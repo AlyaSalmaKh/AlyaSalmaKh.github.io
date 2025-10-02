@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin: 10px 0 5px 0;
+    color: #5a3e2b;
+}
+
+header h3 {
+    font-weight: normal;
+    color: #7a5a44;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px 0;
+    border: 3px solid #5a3e2b;
+    object-fit: cover; 
+}
+
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a img {
+    width: 60px;  
+    height: 60px;
+    margin: 0 15px;
+    transition: transform 0.3s;
+}
+
+.social-links a img:hover {
+    transform: scale(1.2);
+}
+
+.skills {
+    margin-top: 30px;
+}
+
+.skills table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.skills th, .skills td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.skills th {
+    background-color: #d3b89a;
+    color: #fff;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+a {
+    text-decoration: none;
+}

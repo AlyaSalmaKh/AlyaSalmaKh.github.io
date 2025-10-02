@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Web - Alya Salma Khoerunnisaa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo kucing.ico" type="image/png">
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="formal 2.jpg" alt="Foto Profil">
+        </div>
+
+       <header>
+            <h1>Alya Salma Khoerunnisaa</h1>
+            <h2>102022430027 | Fakultas Rekayasa Industri | S1 Sistem Informasi | Telkom University</h2>
+            <h3>Fokus: Data & Pemrograman | Email: alyasalmakh8@gmail.com</h3>
+        </header>
+
+
+        <div class="social-links">
+            <a href="https://github.com/AlyaSalmaKh" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/100/000000/github.png" alt="Github">
+            </a>
+            <a href="https://instagram.com/alyaskhrr" target="_blank">
+                <img src="https://img.icons8.com/fluency/96/000000/instagram-new.png" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com/in/alya-salma-khoerunnisaa-01426b343/" target="_blank">
+                <img src="https://img.icons8.com/fluency/96/000000/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://x.com/chizueff" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/100/000000/twitterx.png" alt="X">
+            </a>
+        </div>
+
+        <section class="skills">
+            <h2>My Skills</h2>
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>HTML & CSS</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Java</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Database (SQL)</td>
+                    <td>Intermediate</td>
+                </tr>
+            </table>
+        </section>
+
+            <footer>
+        <p>Hari ini: <span id="date-time"></span></p>
+    </footer>
+
+    <script>
+        function updateDate() {
+            const today = new Date();
+            document.getElementById("date-time").innerText = today.toLocaleDateString("id-ID", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+        updateDate();
+        setInterval(updateDate, 86400000);
+    </script>
+
+</body>
+</html>
